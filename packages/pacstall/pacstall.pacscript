@@ -40,7 +40,7 @@ maintainer=(
   "Elsie19 <hwengerstickel@pm.me>"
 )
 backup=('usr/share/pacstall/repo/pacstallrepo' 'usr/share/pacstall/update')
-source=("https://github.com/pacstall/pacstall/archive/refs/tags/${pkgver}.zip")
+source=("https://github.com/brainchild0/pacstall/archive/refs/tags/inplace-demo-pkgsrc.zip")
 
 prepare() {
   cd "${pkgname}-${pkgver}"
