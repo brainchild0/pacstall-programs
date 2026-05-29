@@ -40,10 +40,10 @@ maintainer=(
   "Elsie19 <hwengerstickel@pm.me>"
 )
 backup=('usr/share/pacstall/repo/pacstallrepo' 'usr/share/pacstall/update')
-source=("https://github.com/brainchild0/pacstall/archive/refs/tags/inplace-demo-pkgsrc.zip")
+source=("@d::https://github.com/brainchild0/pacstall/archive/refs/tags/inplace-demo-pkgsrc.zip")
 
 prepare() {
-  cd "${pkgname}-${pkgver}"
+  cd d
   mkdir -p "${pkgdir}/usr/bin/"
   mkdir -p "${pkgdir}/usr/share/pacstall/scripts/"
   mkdir -p "${pkgdir}/usr/share/pacstall/repo/"
@@ -62,7 +62,7 @@ prepare() {
 }
 
 package() {
-  cd "${pkgname}-${pkgver}"
+  cd d
   install -Dm755 pacstall "${pkgdir}/usr/bin/"
   install -Dm755 "misc/scripts"/* "${pkgdir}/usr/share/pacstall/scripts/"
   gzip -9n misc/man/pacstall.8
