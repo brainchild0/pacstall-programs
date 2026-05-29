@@ -43,6 +43,7 @@ backup=('usr/share/pacstall/repo/pacstallrepo' 'usr/share/pacstall/update')
 source=("@d::https://github.com/brainchild0/pacstall/archive/refs/tags/inplace-demo-pkgsrc.zip")
 
 prepare() {
+          ls
   cd d
   mkdir -p "${pkgdir}/usr/bin/"
   mkdir -p "${pkgdir}/usr/share/pacstall/scripts/"

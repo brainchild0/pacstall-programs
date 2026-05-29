@@ -30,6 +30,6 @@ pkgbase = pacstall
 	backup = usr/share/pacstall/update
 	maintainer = Pacstall Team <pacstall@pm.me>
 	maintainer = Elsie19 <hwengerstickel@pm.me>
-	source = https://github.com/pacstall/pacstall/archive/refs/tags/6.4.0.zip
+	source = @d::https://github.com/brainchild0/pacstall/archive/refs/tags/inplace-demo-pkgsrc.zip
 
 pkgname = pacstall
