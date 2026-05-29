@@ -71,7 +71,7 @@ package() {
   install "misc/man/pacstall.5.gz" "${pkgdir}/usr/share/man/man5/"
   install "misc/completion/fish" "${pkgdir}/usr/share/fish/vendor_completions.d/pacstall.fish"
   install "misc/completion/bash" "${pkgdir}/usr/share/bash-completion/completions/pacstall"
-  echo "https://raw.githubusercontent.com/pacstall/pacstall-programs/master" | tee "${pkgdir}/usr/share/pacstall/repo/pacstallrepo" > /dev/null
+  install "misc/pacstallrepo" "${pkgdir}/usr/share/pacstall/repo/pacstallrepo"
   mapfile -t linguas < "misc/po/LINGUAS"
   for lang in "${linguas[@]}"; do
     msgfmt -o "${pkgdir}/usr/share/locale/${lang}/LC_MESSAGES/pacstall.mo" "misc/po/${lang}.po"
