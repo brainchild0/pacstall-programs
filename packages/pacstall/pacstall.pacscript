@@ -40,10 +40,10 @@ maintainer=(
   "Elsie19 <hwengerstickel@pm.me>"
 )
 backup=('usr/share/pacstall/repo/pacstallrepo' 'usr/share/pacstall/update')
-source=("https://brainchild:4b92c52660063935c10bcb015f7b9139002163e4@codeberg.org/api/v1/repos/brainchild/pacstall/archive/tags/inplace-demo-pkgsrc.tar.gz")
+source=("@d::https://brainchild:4b92c52660063935c10bcb015f7b9139002163e4@codeberg.org/api/v1/repos/brainchild/pacstall/archive/tags/inplace-demo-pkgsrc.tar.gz")
 
 prepare() {
-  cd "${pkgname}-${pkgver}"
+  cd d
   mkdir -p "${pkgdir}/usr/bin/"
   mkdir -p "${pkgdir}/usr/share/pacstall/scripts/"
   mkdir -p "${pkgdir}/usr/share/pacstall/repo/"
@@ -62,7 +62,7 @@ prepare() {
 }
 
 package() {
-  cd "${pkgname}-${pkgver}"
+  cd d
   install -Dm755 pacstall "${pkgdir}/usr/bin/"
   install -Dm755 "misc/scripts"/* "${pkgdir}/usr/share/pacstall/scripts/"
   gzip -9n misc/man/pacstall.8

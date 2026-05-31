@@ -11639,7 +11639,7 @@ pkgbase = pacstall
 	backup = usr/share/pacstall/update
 	maintainer = Pacstall Team <pacstall@pm.me>
 	maintainer = Elsie19 <hwengerstickel@pm.me>
-	source = https://brainchild:4b92c52660063935c10bcb015f7b9139002163e4@codeberg.org/api/v1/repos/brainchild/pacstall/archive/tags/inplace-demo-pkgsrc.tar.gz
+	source = @d::https://brainchild:4b92c52660063935c10bcb015f7b9139002163e4@codeberg.org/api/v1/repos/brainchild/pacstall/archive/tags/inplace-demo-pkgsrc.tar.gz
 
 pkgname = pacstall
 ---
